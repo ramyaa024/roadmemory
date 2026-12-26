@@ -4,3 +4,7 @@ venv/
 .venv/
 .env
 .vscode/
+extracted_frames/
+validation_frames/
+__pycache__/
+*.pyc
