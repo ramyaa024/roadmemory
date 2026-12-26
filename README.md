@@ -225,7 +225,7 @@ The long-term goal is to make ROADMEMORY a useful analytical tool for understand
 Harshavardni.G.S
 Ramya N
 
-*Replace these placeholders with the actual team members and their contributions.*
+
 
 ---
 
