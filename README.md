@@ -225,6 +225,12 @@ The long-term goal is to make ROADMEMORY a useful analytical tool for understand
 Harshavardni.G.S
 Ramya N
 
+## Demo and Presentation
+
+- **Demo Video:** [Watch ROADMEMORY Demo](https://drive.google.com/file/d/1LAyzWsnv0SM4KWoCjlKwoMzrgmXLXklR/view?usp=sharing)
+- **Pitch Deck:** [View ROADMEMORY Pitch Deck](https://docs.google.com/presentation/d/16pH8wISMHQLmh971QDr8gRWEb3HO37GH/edit?usp=sharing&ouid=107834441537837286431&rtpof=true&sd=true)
+- **GitHub Repository:** [ROADMEMORY](https://github.com/ramyaa024/roadmemory)
+
 
 
 ---
