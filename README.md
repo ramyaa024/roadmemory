@@ -222,11 +222,8 @@ The long-term goal is to make ROADMEMORY a useful analytical tool for understand
 **Project:** ROADMEMORY
 
 **Team Members:**
-
-- [Name 1] – [Contribution]
-- [Name 2] – [Contribution]
-- [Name 3] – [Contribution]
-- [Name 4] – [Contribution]
+Harshavardni.G.S
+Ramya N
 
 *Replace these placeholders with the actual team members and their contributions.*
 
